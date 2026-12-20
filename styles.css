@@ -1,0 +1,21 @@
+/* MAIN */
+body {
+	min-height: 100vh;
+	background-image: linear-gradient(to top, #deffff, #ffffff);
+	background-repeat: no-repeat;
+	overflow-y: hidden;
+}
+
+h1 {
+	font-family: "Montserrat";
+	font-weight: 455;
+	font-size: 54px;
+}
+
+/* ELEMENT SPECIFIC */
+.title {
+	font-size: 80px;
+	padding-top: 13vh; 
+	padding-left: 13vh;
+	font-weight: 500;
+}
