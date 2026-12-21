@@ -1,8 +1,28 @@
+/* 
+Key:
+LS - loadingscreen 
+*/
+
+/* ANIMATIONS */
+@keyframes LSTitleGradient {
+	0%, 100% {text-shadow: 0 0 5px #ff0000;}
+	14.28% {text-shadow: 0 0 5px #ff8800;}
+	28.57% {text-shadow: 0 0 5px #ffff00;}
+	42.85% {text-shadow: 0 0 5px #00ff08;}
+	57.14% {text-shadow: 0 0 5px #0008ff;}
+	71.42% {text-shadow: 0 0 5px #6400b0;}
+	85.71% {text-shadow: 0 0 5px #ff00ea;}
+}
+
+@keyframes LSTitleRotate {
+	from {transform: rotate(-3deg);}
+	to {transform: rotate(3deg);}
+}
+
 /* MAIN */
 body {
 	min-height: 100vh;
-	background-image: linear-gradient(to top, #deffff, #ffffff);
-	background-repeat: no-repeat;
+	margin: 0%;
 	overflow-y: hidden;
 }
 
@@ -13,10 +33,20 @@ h1 {
 }
 
 /* ELEMENT SPECIFIC */
+.loadingscreen {
+	display: flex;
+	justify-content: center;
+	align-items: flex-start;
+	background-color: #ffffff;
+	width: 100vw;
+	height: 100vh;
+}
+
 .title {
-	font-size: 80px;
-	padding-top: 13vh; 
-	padding-left: 13vh;
-	font-weight: 500;
+	animation: LSTitleGradient 4s linear infinite, LSTitleRotate 4s linear infinite alternate;
+	padding-top: 5vh;
 	margin: 0;
+	font-size: 150px;
+	font-weight: 600;
+	
 }
